@@ -1,4 +1,3 @@
-
 package com.example.productmanagement.model;
 
 import jakarta.validation.constraints.*;
